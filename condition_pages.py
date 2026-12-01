@@ -12,7 +12,7 @@ CONDITION_PAGES = {
         summary="Optic neuritis is inflammation of the optic nerve, the cable that carries what the eye sees to the brain. It usually affects one eye and vision often improves over weeks to months, but finding the cause helps prevent further damage, protecting your vision and your long-term health.",
         sections=[
             ("Common symptoms", """<ul>
-  <li>Blurred, dim or lost vision in one eye that develops over hours to a few days</li>
+  <li>Blurred, dim or lost vision in one or both eyes that develops over hours to a few days</li>
   <li>Pain behind the eye, often worse when you move your eye</li>
   <li>Colors, especially red, looking faded or washed out</li>
   <li>A dark or blurry spot in the center of your vision</li>
