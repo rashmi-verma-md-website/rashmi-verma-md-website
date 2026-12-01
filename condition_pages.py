@@ -42,11 +42,11 @@ CONDITION_PAGES = {
         summary="Papilledema is swelling of the optic nerves caused by raised pressure inside the skull. Idiopathic intracranial hypertension (IIH) is one of its most common causes. Without treatment, the pressure can permanently damage vision, often without warning.",
         sections=[
             ("Common symptoms", """<ul>
-  <li>Headaches, often daily and sometimes worse when lying down or in the morning</li>
+  <li>Headaches, often daily and sometimes worse when lying down, sleeping or in the morning</li>
   <li>Brief episodes of dimmed or lost vision lasting seconds, often when standing up or bending over</li>
-  <li>A whooshing sound in the ears that pulses with the heartbeat</li>
-  <li>Double vision</li>
-  <li>Blurred vision or loss of side vision</li>
+  <li>A whooshing sound in the ears that pulses with the heartbeat, or ringing in your ears</li>
+  <li>Double vision in some patients</li>
+  <li>Blurred vision, a blind spot in your vision or loss of peripheral vision</li>
 </ul>
 <p>Some people have no symptoms, and the swelling is found during a routine eye exam.</p>"""),
             ("What causes it?", """<p>Papilledema can be caused by brain tumors, blood clots in the brain's veins, infections, bleeding or other conditions, so it always needs prompt brain imaging.</p>
