@@ -154,7 +154,7 @@ CONDITION_PAGES = {
   <li><strong>Genetic testing</strong> when a hereditary cause is suspected</li>
 </ul>"""),
             ("Treatment", """<ul>
-  <li><strong>Giant cell arteritis:</strong> high-dose steroids started right away to protect the other eye, with long-term care coordinated with rheumatology</li>
+  <li><strong>Giant cell arteritis:</strong> high-dose IV steroids started right away, in the emergency room or hospital, to protect the other eye, with long-term care coordinated with rheumatology</li>
   <li><strong>NAION:</strong> there is no proven treatment to restore vision, but some people improve on their own. Controlling blood pressure, diabetes, cholesterol and sleep apnea helps protect the other eye.</li>
   <li><strong>Compressive causes:</strong> treating the tumor, aneurysm or thyroid eye disease, often with neurosurgery or other specialists</li>
   <li><strong>Toxic and nutritional causes:</strong> stopping the cause and replacing missing vitamins, which can allow vision to recover</li>
