@@ -137,7 +137,7 @@ CONDITION_PAGES = {
 </ul>
 <p>If you are over 50, watch for headache, scalp tenderness, jaw pain when chewing, fatigue, fever or weight loss. These can be signs of <strong>giant cell arteritis</strong>, which needs treatment right away.</p>"""),
             ("Types and causes", """<ul>
-  <li><strong>Non-arteritic ischemic optic neuropathy (NAION):</strong> the most common cause of sudden optic nerve damage in adults over 50. It is linked to diabetes, high blood pressure, high cholesterol, sleep apnea and a small, crowded optic nerve.</li>
+  <li><strong>Non-arteritic ischemic optic neuropathy (NAION):</strong> the most common cause of sudden optic nerve damage in adults over 50. It is linked to diabetes, high blood pressure, high cholesterol, sleep apnea, certain medications, and a small, crowded optic nerve.</li>
   <li><strong>Arteritic ischemic optic neuropathy:</strong> caused by giant cell arteritis, an inflammation of blood vessels. Without prompt treatment it can cause blindness in both eyes.</li>
   <li><strong>Posterior ischemic optic neuropathy (PION):</strong> reduced blood flow farther back along the nerve, sometimes after major surgery, severe blood loss or giant cell arteritis.</li>
   <li><strong>Compressive optic neuropathy:</strong> pressure on the nerve from a tumor, an aneurysm or swollen eye muscles in thyroid eye disease.</li>
