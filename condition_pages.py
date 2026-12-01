@@ -55,8 +55,8 @@ CONDITION_PAGES = {
   <li><strong>Dilated eye exam</strong> to see and grade the optic nerve swelling</li>
   <li><strong>OCT imaging</strong> to measure the swelling precisely</li>
   <li><strong>Visual field testing</strong> to check for loss of side vision</li>
-  <li><strong>MRI and MR venography</strong> of the brain to look for other causes</li>
-  <li><strong>Lumbar puncture (spinal tap)</strong> to measure the pressure of the fluid around the brain and test the fluid</li>
+  <li><strong>MRI of the brain and orbits and MR venography</strong> of the brain to look for other causes</li>
+  <li><strong>Lumbar puncture (spinal tap)</strong> to measure the pressure of the fluid around the brain and send the fluid for lab testing</li>
 </ul>"""),
             ("Treatment", """<ul>
   <li><strong>Medication</strong> such as acetazolamide, which reduces the fluid that builds up pressure</li>
