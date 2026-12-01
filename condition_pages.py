@@ -9,7 +9,7 @@ CONDITION_PAGES = {
     "optic-neuritis": dict(
         title="Optic Neuritis",
         description="Optic neuritis explained: symptoms, causes including multiple sclerosis, NMOSD and MOGAD, testing, treatment and recovery. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Optic neuritis is inflammation of the optic nerve, the cable that carries what the eye sees to the brain. It usually affects one eye and often improves over weeks to months, but finding the cause matters for protecting your vision and your long-term health.",
+        summary="Optic neuritis is inflammation of the optic nerve, the cable that carries what the eye sees to the brain. It usually affects one eye and vision often improves over weeks to months, but finding the cause helps prevent further damage, protecting your vision and your long-term health.",
         sections=[
             ("Common symptoms", """<ul>
   <li>Blurred, dim or lost vision in one eye that develops over hours to a few days</li>
