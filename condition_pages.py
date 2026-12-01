@@ -127,7 +127,7 @@ CONDITION_PAGES = {
     "optic-neuropathies": dict(
         title="Ischemic and Other Optic Neuropathies",
         description="Optic neuropathies explained: ischemic optic neuropathy (NAION), giant cell arteritis, compressive, traumatic, hereditary (LHON) and toxic or nutritional causes, testing and treatment. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="An optic neuropathy is damage to the optic nerve, the cable that carries what the eye sees to the brain. The damage can come from reduced blood flow, pressure on the nerve, injury, inherited conditions, toxins or a lack of certain vitamins. Finding the cause quickly can protect the other eye and sometimes restore vision.",
+        summary="An optic neuropathy is damage to the optic nerve, the cable that carries visual information from the eye to the brain. The damage can come from reduced or obstructed blood flow, pressure on the nerve, injury, inherited conditions, toxins or a lack of certain vitamins. Finding the cause quickly can protect the other eye and sometimes help in stabilizing vision in the affected eye.",
         sections=[
             ("Common symptoms", """<ul>
   <li>Sudden, painless vision loss in one eye, often noticed on waking</li>
