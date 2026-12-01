@@ -161,7 +161,7 @@ CONDITION_PAGES = {
   <li><strong>Hereditary causes:</strong> genetic counseling, support and low vision services</li>
 </ul>"""),
         ],
-        urgent="If you are over 50 and have new vision loss, especially with headache, scalp tenderness or jaw pain when chewing, go to the emergency room the same day. Giant cell arteritis can cause permanent vision loss in both eyes within days.",
+        urgent="If you are over 50 and have new vision loss, especially with headache, scalp tenderness or jaw pain when chewing, go to the emergency room the same day. Giant cell arteritis can cause rapid and permanent vision loss in both eyes within days.",
     ),
     "cranial-nerve-palsies": dict(
         title="Cranial Nerve Palsies",
