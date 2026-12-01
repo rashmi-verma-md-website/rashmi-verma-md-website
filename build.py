@@ -360,8 +360,6 @@ def condition_page(slug, c):
 <section class="section"><div class="wrap narrow prose">
   <div class="note warn"><h2 class="note-title">When to get emergency care</h2><p>{c['urgent']}</p></div>
   {secs}
-  <h2>How Dr. Verma can help</h2>
-  <p>Dr. Verma is trained in both neurology and neuro-ophthalmology. She looks at the eye, the optic nerve and the brain together, explains your results in plain language, and works closely with your eye doctor, neurologist and other specialists.</p>
   <p class="disclaimer">This page is general information and is not medical advice. Please talk with a doctor about your own symptoms.</p>
   <p><a class="text-link" href="conditions.html">← All conditions</a></p>
 </div></section>
