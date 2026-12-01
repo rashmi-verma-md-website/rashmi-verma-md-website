@@ -87,8 +87,8 @@ CONDITION_PAGES = {
 </ul>"""),
             ("How it is diagnosed", """<p>Dr. Verma measures how your eyes line up in different directions using prisms, examines eye movements, eyelids and pupils, and checks for fatigue. Depending on the findings, blood tests or brain imaging may be needed.</p>"""),
             ("Treatment", """<ul>
-  <li><strong>Treating the cause,</strong> such as myasthenia gravis or thyroid eye disease</li>
-  <li><strong>Watchful waiting:</strong> many nerve palsies from diabetes or high blood pressure improve on their own within about three months</li>
+  <li><strong>Treating the cause,</strong> such as myasthenia gravis or thyroid eye disease, along with other specialists as needed</li>
+  <li><strong>Watchful waiting:</strong> many nerve palsies from diabetes or high blood pressure improve within about three months, with control of these medical conditions</li>
   <li><strong>Relief while you recover:</strong> patching one eye or temporary stick-on prism lenses</li>
   <li><strong>Prism glasses</strong> for long-term double vision</li>
   <li><strong>Referral for eye muscle surgery</strong> when double vision is stable and does not resolve</li>
