@@ -99,7 +99,7 @@ CONDITION_PAGES = {
     "visual-field-loss": dict(
         title="Visual Field Loss",
         description="Visual field loss explained: patterns of side and central vision loss, causes such as stroke, pituitary tumors and optic nerve disease, testing and rehabilitation. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Your visual field is everything you can see while looking straight ahead, including your side vision. Loss of part of the visual field can come from damage anywhere along the pathway from the eye to the back of the brain. The pattern of loss helps show where the problem is.",
+        summary="Your visual field is everything you can see while looking straight ahead, including your peripheral vision. Loss of part of the visual field can come from damage anywhere along the pathway from the eye to the back of the brain. The pattern of loss helps recognize the underlying problem.",
         sections=[
             ("Signs you may notice", """<ul>
   <li>Bumping into things or people on one side</li>
