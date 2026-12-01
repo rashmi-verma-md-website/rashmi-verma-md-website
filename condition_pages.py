@@ -59,10 +59,10 @@ CONDITION_PAGES = {
   <li><strong>Lumbar puncture (spinal tap)</strong> to measure the pressure of the fluid around the brain and send the fluid for lab testing</li>
 </ul>"""),
             ("Treatment", """<ul>
-  <li><strong>Medication</strong> such as acetazolamide, which reduces the fluid that builds up pressure</li>
-  <li><strong>Weight management,</strong> which can lower the pressure for many patients. Dr. Verma coordinates with weight management programs.</li>
+  <li><strong>Medication</strong> called acetazolamide, which reduces the fluid that builds up pressure</li>
+  <li><strong>Weight management,</strong> which can lower the pressure for many patients, in coordination with your nutritionist</li>
   <li><strong>Headache treatment,</strong> in coordination with your neurologist</li>
-  <li><strong>Surgery when vision is at risk,</strong> such as optic nerve sheath fenestration, a shunt, or venous sinus stenting, performed by surgical colleagues</li>
+  <li><strong>Surgery when vision is at risk,</strong> such as a brain shunt, venous sinus stenting, or optic nerve sheath fenestration, performed by surgical colleagues</li>
 </ul>
 <p>Because vision can worsen without obvious symptoms, regular visits with visual field testing and OCT are an important part of care.</p>"""),
         ],
