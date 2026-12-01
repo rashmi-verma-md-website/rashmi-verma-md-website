@@ -34,7 +34,7 @@ CONDITION_PAGES = {
             ("Treatment and recovery", """<p>Many people recover much of their vision over several weeks to months. High-dose steroids may be recommended to speed recovery, and prompt treatment is especially important when NMOSD or MOGAD is suspected. Some people notice that colors or contrast stay slightly different after recovery.</p>
 <p>If tests suggest MS or another demyelinating disease, Dr. Verma works with your neurologist so you can start long-term treatment that lowers the risk of future attacks.</p>"""),
         ],
-        urgent="Sudden vision loss needs to be checked the same day. If vision loss comes with weakness, numbness, trouble speaking or a severe headache, call 911.",
+        urgent="Sudden vision loss needs to be checked the same day. If vision loss is accompanied by eye pain, weakness, numbness, trouble speaking or a severe headache, call 911.",
     ),
     "papilledema-iih": dict(
         title="Papilledema and Idiopathic Intracranial Hypertension (IIH)",
