@@ -143,7 +143,7 @@ CONDITION_PAGES = {
   <li><strong>Compressive optic neuropathy:</strong> pressure on the nerve from a tumor, an aneurysm or swollen eye muscles in thyroid eye disease.</li>
   <li><strong>Traumatic optic neuropathy:</strong> injury to the nerve from a blow to the head or face.</li>
   <li><strong>Hereditary optic neuropathies,</strong> such as Leber's hereditary optic neuropathy (LHON) and dominant optic atrophy.</li>
-  <li><strong>Toxic and nutritional optic neuropathies:</strong> from certain medicines such as ethambutol, heavy alcohol or tobacco use, methanol, or low vitamin B12, folate or copper.</li>
+  <li><strong>Toxic and nutritional optic neuropathies:</strong> from heavy alcohol or tobacco use, methanol, low vitamin B12, folate or copper, or certain medicines such as ethambutol and amiodarone.</li>
 </ul>"""),
             ("How it is diagnosed", """<ul>
   <li><strong>A complete neuro-ophthalmic exam</strong> of vision, color vision, pupils and the optic nerve</li>
