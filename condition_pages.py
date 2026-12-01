@@ -118,7 +118,7 @@ CONDITION_PAGES = {
   <li><strong>Automated visual field testing</strong> to map exactly which areas are affected</li>
   <li><strong>OCT imaging</strong> of the optic nerve and retina</li>
   <li><strong>A complete neuro-ophthalmic exam</strong></li>
-  <li><strong>MRI or other imaging</strong> when needed to find the cause</li>
+  <li><strong>MRI of the brain and orbits</strong> plus any other imaging as needed to find the cause</li>
 </ul>"""),
             ("Treatment and rehabilitation", """<p>Treatment focuses on the cause. For example, vision may improve after treatment of a pituitary tumor, and some loss after stroke improves in the first months.</p>
 <p>When loss is permanent, rehabilitation can help you make the most of the vision you have: scanning techniques, reading strategies, prism glasses and referral to low vision and occupational therapy services. Dr. Verma can also advise you about driving safety.</p>"""),
