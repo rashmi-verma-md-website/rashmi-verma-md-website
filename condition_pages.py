@@ -130,8 +130,8 @@ CONDITION_PAGES = {
         summary="An optic neuropathy is damage to the optic nerve, the cable that carries visual information from the eye to the brain. The damage can come from reduced or obstructed blood flow, pressure on the nerve, injury, inherited conditions, toxins or a lack of certain vitamins. Finding the cause quickly can protect the other eye and sometimes help in stabilizing vision in the affected eye.",
         sections=[
             ("Common symptoms", """<ul>
-  <li>Sudden, painless vision loss in one eye, often noticed on waking</li>
-  <li>Loss of the upper or lower half of vision in one eye</li>
+  <li>Sudden, painless vision loss in one eye (rarely both eyes), often noticed on waking</li>
+  <li>Loss of the upper or lower half of vision, or complete loss of vision, in one eye</li>
   <li>Colors looking faded or washed out</li>
   <li>Slowly worsening vision in one or both eyes</li>
 </ul>
