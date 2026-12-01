@@ -154,7 +154,7 @@ def page(filename, title, description, body, active=None):
   <div class="wrap footer-grid">
     <div>
       <p class="footer-name">{c['name']}</p>
-      <p>Board-certified neurologist, fellowship-trained in neuro-ophthalmology and pediatric ophthalmology. Care for adults and children on Long Island, New York.</p>
+      <p>Board-certified neurologist, fellowship-trained in neuro-ophthalmology and pediatric ophthalmology. Subspecialized neuro-ophthalmic care for adults and children on Long Island, New York.</p>
     </div>
     <div>
       <p class="footer-head">Contact</p>
