@@ -76,7 +76,7 @@ CONDITION_PAGES = {
             ("One eye or both eyes?", """<p>Cover one eye, then the other.</p>
 <ul>
   <li><strong>If the double vision goes away when either eye is covered,</strong> the eyes are not lined up. This is called binocular double vision, and it is the type a neuro-ophthalmologist evaluates.</li>
-  <li><strong>If it stays when you look with only one eye,</strong> the cause is usually in the eye itself, such as dry eye, cataract or a glasses prescription. Your regular eye doctor can help with this.</li>
+  <li><strong>If you still have double vision when you look with only one eye,</strong> the cause is usually in the eye itself, such as dry eye, cataract or a glasses prescription. Your regular eye doctor can help with this.</li>
 </ul>"""),
             ("What causes it?", """<ul>
   <li><strong>Cranial nerve palsies:</strong> weakness of the nerves that move the eyes, from diabetes, high blood pressure, aneurysm, trauma, tumor or stroke</li>
