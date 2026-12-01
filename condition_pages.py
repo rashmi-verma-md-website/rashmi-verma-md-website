@@ -29,7 +29,7 @@ CONDITION_PAGES = {
   <li><strong>Visual field testing</strong> to map any blind spots</li>
   <li><strong>OCT imaging</strong> to measure swelling or thinning of the optic nerve</li>
   <li><strong>MRI of the brain and eye sockets</strong> to look for inflammation and signs of MS</li>
-  <li><strong>Blood tests</strong> for antibodies linked to NMOSD and MOGAD, when appropriate</li>
+  <li><strong>Blood tests</strong> for antibodies linked to NMOSD and MOGAD, and other conditions, when appropriate</li>
 </ul>"""),
             ("Treatment and recovery", """<p>Many people recover much of their vision over several weeks to months. High-dose steroids may be recommended to speed recovery, and prompt treatment is especially important when NMOSD or MOGAD is suspected. Some people notice that colors or contrast stay slightly different after recovery.</p>
 <p>If tests suggest MS or another demyelinating disease, Dr. Verma works with your neurologist so you can start long-term treatment that lowers the risk of future attacks.</p>"""),
