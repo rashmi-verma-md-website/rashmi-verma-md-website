@@ -79,11 +79,11 @@ CONDITION_PAGES = {
   <li><strong>If you still have double vision when you look with only one eye,</strong> the cause is usually in the eye itself, such as dry eye, cataract or a glasses prescription. Your regular eye doctor can help with this.</li>
 </ul>"""),
             ("What causes it?", """<ul>
-  <li><strong>Cranial nerve palsies:</strong> weakness of the nerves that move the eyes, from diabetes, high blood pressure, aneurysm, trauma, tumor or stroke</li>
-  <li><strong>Myasthenia gravis:</strong> an autoimmune condition that causes double vision and droopy eyelids that often worsen as the day goes on</li>
-  <li><strong>Thyroid eye disease:</strong> swelling of the eye muscles</li>
+  <li><strong>Cranial nerve palsies:</strong> diabetes, high blood pressure, aneurysm, trauma, tumor or stroke can cause weakness of the nerves that move the eyes</li>
+  <li><strong>Myasthenia gravis:</strong> an autoimmune condition that causes double vision and droopy eyelids that often worsen in the afternoon, evening and with fatigue</li>
+  <li><strong>Thyroid eye disease:</strong> swelling and tightening of the eye muscles</li>
   <li><strong>Childhood eye misalignment (strabismus)</strong> that becomes harder to control over time</li>
-  <li><strong>Conditions affecting the brainstem,</strong> such as stroke or multiple sclerosis</li>
+  <li><strong>Conditions affecting the brainstem,</strong> such as stroke, tumor or multiple sclerosis</li>
 </ul>"""),
             ("How it is diagnosed", """<p>Dr. Verma measures how your eyes line up in different directions using prisms, examines eye movements, eyelids and pupils, and checks for fatigue. Depending on the findings, blood tests or brain imaging may be needed.</p>"""),
             ("Treatment", """<ul>
