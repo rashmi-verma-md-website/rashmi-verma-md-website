@@ -39,7 +39,7 @@ CONDITION_PAGES = {
     "papilledema-iih": dict(
         title="Papilledema and Idiopathic Intracranial Hypertension (IIH)",
         description="Papilledema and idiopathic intracranial hypertension (IIH) explained: symptoms, causes, testing, treatment and vision monitoring. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Papilledema is swelling of the optic nerves caused by raised pressure inside the skull. Idiopathic intracranial hypertension (IIH) is one of its most common causes. Without treatment, the pressure can slowly and permanently damage vision, often without warning.",
+        summary="Papilledema is swelling of the optic nerves caused by raised pressure inside the skull. Idiopathic intracranial hypertension (IIH) is one of its most common causes. Without treatment, the pressure can permanently damage vision, often without warning.",
         sections=[
             ("Common symptoms", """<ul>
   <li>Headaches, often daily and sometimes worse when lying down or in the morning</li>
