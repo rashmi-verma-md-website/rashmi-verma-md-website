@@ -22,7 +22,7 @@ CONDITION_PAGES = {
 <ul>
   <li><strong>Linked to multiple sclerosis (MS).</strong> Optic neuritis is sometimes the first sign of MS.</li>
   <li><strong>Part of another demyelinating disease,</strong> such as neuromyelitis optica spectrum disorder (NMOSD) or MOG antibody–associated disease (MOGAD). These need different treatment, so telling them apart is important.</li>
-  <li><strong>Related to infection or other inflammatory conditions,</strong> such as sarcoidosis.</li>
+  <li><strong>Related to infection or other inflammatory conditions,</strong> such as cat scratch disease, Lyme disease, tuberculosis (TB) and sarcoidosis, to name a few.</li>
 </ul>"""),
             ("How it is diagnosed", """<p>Dr. Verma checks your vision, color vision, pupils and the optic nerve, and may order:</p>
 <ul>
