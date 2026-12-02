@@ -267,7 +267,7 @@ CONDITION_PAGES = {
   <li><strong>Trouble seeing at night</strong></li>
 </ul>
 <p>Many people with visual snow also have migraine or ringing in the ears (tinnitus).</p>"""),
-            ("How it is diagnosed", """<p>The diagnosis is based on your description of the symptoms and a careful exam. Dr. Verma checks the eyes, the optic nerves and the visual pathways to rule out other conditions that can cause similar symptoms, such as migraine aura, retinal disease or medicine side effects. Visual field testing, OCT imaging or brain imaging may be used when needed.</p>"""),
+            ("How it is diagnosed", """<p>The diagnosis is based on your description of the symptoms and a careful neuro-ophthalmic exam to rule out other conditions that can cause similar symptoms, such as migraine aura, retinal disease or medication side effects. Visual field testing, OCT imaging and brain imaging help to exclude these, as well as any other condition responsible for your symptoms.</p>"""),
             ("Managing visual snow", """<ul>
   <li><strong>Understanding the condition,</strong> which many people find reassuring</li>
   <li><strong>Tinted glasses,</strong> which help some people with light sensitivity</li>
