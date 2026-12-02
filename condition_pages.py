@@ -340,8 +340,8 @@ CONDITION_PAGES = {
   <li><strong>3rd nerve palsy:</strong> one larger pupil with a droopy eyelid and double vision, which can be caused by a brain aneurysm, or by uncontrolled diabetes or high blood pressure, among other causes</li>
 </ul>"""),
             ("How it is diagnosed", """<ul>
-  <li><strong>Measuring the pupils</strong> in bright and dim light</li>
-  <li><strong>Looking at old photos</strong> of you, which can show how long the difference has been there. Please bring a few if you can.</li>
+  <li><strong>Measuring the pupils</strong> in bright and dim light in the office</li>
+  <li><strong>Looking at old photos</strong> of you, which can show how long the difference has been there. Please bring a few close-up ones if you can.</li>
   <li><strong>Eye drop tests</strong> that help tell the causes apart</li>
   <li><strong>Imaging of the head, neck or chest</strong> when a more serious cause is suspected</li>
 </ul>"""),
