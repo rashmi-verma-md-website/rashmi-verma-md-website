@@ -290,7 +290,7 @@ CONDITION_PAGES = {
 </ul>"""),
             ("Hemifacial spasm", """<p>Hemifacial spasm affects <strong>one side of the face</strong>.</p>
 <ul>
-  <li>Twitching that often starts around one eye and spreads to the cheek and mouth on the same side</li>
+  <li>Twitching that often starts around one eye and can involve the cheek and corner of the mouth on the same side</li>
   <li>Spasms that can continue during sleep</li>
   <li>Usually caused by a blood vessel pressing on the facial nerve, and rarely by a tumor</li>
 </ul>"""),
