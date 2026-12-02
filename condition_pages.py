@@ -332,12 +332,12 @@ CONDITION_PAGES = {
         summary="The pupils are the black circles in the center of the eyes that get larger or smaller to control the amount of light going in the eye. Pupils of different sizes in each eye are called anisocoria. It can be harmless, but sometimes it is a sign of a more serious neurological problem that needs attention.",
         sections=[
             ("Common causes", """<ul>
-  <li><strong>Physiologic anisocoria:</strong> a small, harmless difference in pupil size that about one in five people have</li>
+  <li><strong>Physiologic anisocoria:</strong> a small, harmless difference in pupil size that can be seen in about one in five people</li>
   <li><strong>Medicines and eye drops,</strong> such as some motion sickness patches, breathing treatments and dilating drops, which can enlarge one pupil</li>
   <li><strong>Previous eye injury, inflammation or surgery</strong></li>
-  <li><strong>Adie's tonic pupil:</strong> one larger pupil that reacts slowly to light and can make focusing up close harder. It is usually harmless.</li>
+  <li><strong>Adie's tonic pupil:</strong> one larger pupil that reacts slowly to light and can make focusing up close harder.</li>
   <li><strong>Horner syndrome:</strong> one smaller pupil with a slightly droopy eyelid. It can come from a problem anywhere along a nerve pathway that runs from the brain, down the neck and into the chest, such as a tear in a neck artery, stroke or a tumor.</li>
-  <li><strong>3rd nerve palsy:</strong> one larger pupil with a droopy eyelid and double vision, which can be caused by a brain aneurysm</li>
+  <li><strong>3rd nerve palsy:</strong> one larger pupil with a droopy eyelid and double vision, which can be caused by a brain aneurysm, or by uncontrolled diabetes or high blood pressure, among other causes</li>
 </ul>"""),
             ("How it is diagnosed", """<ul>
   <li><strong>Measuring the pupils</strong> in bright and dim light</li>
