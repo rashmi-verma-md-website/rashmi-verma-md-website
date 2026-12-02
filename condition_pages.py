@@ -329,7 +329,7 @@ CONDITION_PAGES = {
     "unequal-pupils": dict(
         title="Unequal or Abnormal Pupils",
         description="Unequal pupils (anisocoria) explained: harmless causes, Adie's tonic pupil, Horner syndrome and third nerve palsy, testing and when to seek care. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="The pupils are the black circles in the center of the eyes that get larger or smaller to control how much light comes in. Pupils of different sizes are called anisocoria. Often this is harmless, but sometimes it is a sign of a nerve problem that needs attention.",
+        summary="The pupils are the black circles in the center of the eyes that get larger or smaller to control the amount of light going in the eye. Pupils of different sizes in each eye are called anisocoria. It can be harmless, but sometimes it is a sign of a more serious neurological problem that needs attention.",
         sections=[
             ("Common causes", """<ul>
   <li><strong>Physiologic anisocoria:</strong> a small, harmless difference in pupil size that about one in five people have</li>
