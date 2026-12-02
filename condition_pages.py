@@ -229,13 +229,13 @@ CONDITION_PAGES = {
         summary="Much of the brain is involved in vision, so a stroke can affect how you see even when the eyes themselves are healthy. Understanding exactly what has changed is the first step towards rehabilitation.",
         sections=[
             ("Common vision problems after stroke", """<ul>
-  <li><strong>Hemianopia:</strong> loss of the same half of vision, right or left, in both eyes</li>
-  <li><strong>Quadrantanopia:</strong> loss of a quarter of the field of vision</li>
-  <li><strong>Visual neglect:</strong> not noticing things on one side, even when the eyes can see them</li>
-  <li><strong>Double vision or jumpy vision</strong> from strokes affecting the brainstem</li>
-  <li><strong>Trouble reading,</strong> recognizing faces, judging distances or seeing movement</li>
-  <li><strong>Cortical visual impairment:</strong> reduced vision because the visual parts of the brain are damaged</li>
-  <li><strong>Seeing things that are not there,</strong> such as patterns or figures, in the area of lost vision. This is common, is not a sign of a mental illness, and is called Charles Bonnet syndrome.</li>
+  <li><strong>Hemianopia:</strong> loss of half of your vision on one side, right or left, in both eyes</li>
+  <li><strong>Quadrantanopia:</strong> loss of a quarter of the field of vision, often described as "pie in the sky" or "pie on the floor"</li>
+  <li><strong>Visual neglect:</strong> not being able to notice things on one side, even when the eyes can see them</li>
+  <li><strong>Double vision or jumpy vision</strong> from strokes affecting the brainstem, which cause abnormal eye movements</li>
+  <li><strong>Trouble reading,</strong> recognizing faces, judging distances or appreciating movement</li>
+  <li><strong>Cortical visual impairment:</strong> reduced or lost vision from damage to the visual centers of the brain</li>
+  <li><strong>Seeing things that are not there,</strong> such as patterns or figures, sometimes even animals or people, in the area of lost vision. This is common, especially with severe vision loss, is not a sign of a mental illness, and is called Charles Bonnet syndrome.</li>
 </ul>"""),
             ("How it is diagnosed", """<ul>
   <li><strong>Visual field testing</strong> to map exactly what has been lost</li>
