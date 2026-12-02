@@ -370,6 +370,6 @@ CONDITION_PAGES = {
   <li><strong>Talking with your doctor about birth control:</strong> for women who have migraine with aura, estrogen-containing birth control can raise the risk of stroke</li>
 </ul>"""),
         ],
-        urgent="Call 911 if visual symptoms come with weakness, numbness, trouble speaking or confusion, or with a sudden severe headache. Get checked promptly if you have a first-ever aura after age 50 or an aura that lasts more than an hour.",
+        urgent="Call 911 if visual symptoms are associated with weakness, numbness, trouble speaking or confusion, or with a sudden severe headache. Get checked promptly if you have a first-ever aura after age 50 or an aura that lasts more than an hour.",
     ),
 }
