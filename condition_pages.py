@@ -275,7 +275,7 @@ CONDITION_PAGES = {
   <li><strong>Medication,</strong> which helps some people. There is no single proven treatment yet, and research is ongoing.</li>
 </ul>"""),
         ],
-        urgent="Visual snow itself is not an emergency. But if you have a sudden new change in your vision, especially with weakness, numbness, trouble speaking or a severe headache, call 911.",
+        urgent="Visual snow itself is not an emergency. But if you have a sudden new change in your vision, double vision or vision loss, especially with weakness, numbness, trouble speaking or a severe headache, call 911.",
     ),
     "blepharospasm-hemifacial-spasm": dict(
         title="Blepharospasm and Hemifacial Spasm",
