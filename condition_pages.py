@@ -252,7 +252,7 @@ CONDITION_PAGES = {
 </ul>
 <p>Dr. Verma works with your neurologist and rehabilitation team as part of your stroke care.</p>"""),
         ],
-        urgent="Sudden vision loss, double vision, weakness, numbness, facial drooping or trouble speaking can be signs of a new stroke. Call 911 right away.",
+        urgent="Sudden central or peripheral vision loss, double vision, weakness, numbness, facial drooping or trouble speaking can be signs of a new stroke. Call 911 right away, instead of waiting to contact your doctor.",
     ),
     "visual-snow": dict(
         title="Visual Snow",
