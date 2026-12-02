@@ -257,7 +257,7 @@ CONDITION_PAGES = {
     "visual-snow": dict(
         title="Visual Snow",
         description="Visual snow syndrome explained: constant TV-static vision, afterimages, light sensitivity and night vision problems, testing and management. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Visual snow is the constant sight of tiny flickering dots, like the static on an old television, across your whole field of vision, with your eyes open or closed. It is thought to come from how the brain processes vision, not from damage to the eyes. It is not dangerous and does not cause blindness, but it can be very bothersome.",
+        summary="Visual snow is the constant visualization of tiny flickering dots, like the static on an old television, across your whole field of vision, with your eyes open or closed. It is thought to come from how the brain processes vision, not from damage to the eyes. It is not dangerous and does not cause blindness, but can be bothersome.",
         sections=[
             ("Common symptoms", """<p>Visual snow syndrome is diagnosed when the static is present all the time for more than three months, together with at least two of these:</p>
 <ul>
