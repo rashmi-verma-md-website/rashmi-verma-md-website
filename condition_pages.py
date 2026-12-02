@@ -296,10 +296,10 @@ CONDITION_PAGES = {
 </ul>"""),
             ("How it is diagnosed", """<p>Dr. Verma diagnoses these conditions with a careful history and exam. An MRI of the brain, orbits and face is usually done to look at the facial nerve, as well as to exclude any other brain conditions. Dry eye and eyelid problems that can trigger or worsen blinking are also evaluated and appropriately managed.</p>"""),
             ("Treatment", """<ul>
-  <li><strong>Botox (onabotulinumtoxinA) injections</strong> in the office relax the overactive muscles. The effect usually starts within a few days and lasts about three months, so injections are repeated.</li>
+  <li><strong>Botox (onabotulinumtoxinA) injections</strong> in the office relax the overactive muscles. The effect usually starts within a few days and lasts about three months, and repeat injections are needed.</li>
   <li><strong>Possible side effects</strong> are usually mild and temporary, such as bruising, a droopy eyelid, dry eye or double vision.</li>
   <li><strong>Dry eye treatment and tinted glasses</strong> can reduce triggers.</li>
-  <li><strong>Surgery</strong> is an option for some people: eyelid muscle surgery for blepharospasm, or a procedure to move the blood vessel off the facial nerve for hemifacial spasm.</li>
+  <li><strong>Surgery</strong> is an option for some people: a procedure to move the blood vessel off the facial nerve for hemifacial spasm.</li>
 </ul>"""),
         ],
         urgent="Blepharospasm and hemifacial spasm are typically not emergencies. But sudden weakness or drooping of one side of the face, rather than twitching, can be a sign of stroke. Call 911 right away.",
