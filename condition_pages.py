@@ -322,7 +322,7 @@ CONDITION_PAGES = {
   <li><strong>MRI and blood tests</strong> to find a cause for your visual symptoms</li>
   <li><strong>You might also need electrical tests of the retina and visual pathways (ERG and VEP),</strong> arranged when needed</li>
 </ul>"""),
-            ("What to bring", """<p>Records from your previous eye exams, test results and any MRI or CT reports and images help Dr. Verma see how your vision has changed over time and avoid repeating tests.</p>"""),
+            ("What to bring", """<p>Records from your previous eye exams, test results and any MRI or CT reports and images help Dr. Verma see how your vision has changed over time.</p>"""),
         ],
         urgent="Sudden vision loss or changes in vision need to be checked the same day. If they come with weakness, numbness, trouble speaking or a severe headache, call 911.",
     ),
