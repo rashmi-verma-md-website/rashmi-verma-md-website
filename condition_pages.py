@@ -324,7 +324,7 @@ CONDITION_PAGES = {
 </ul>"""),
             ("What to bring", """<p>Records from your previous eye exams, test results and any MRI or CT reports and images help Dr. Verma see how your vision has changed over time and avoid repeating tests.</p>"""),
         ],
-        urgent="Sudden vision loss needs to be checked the same day. If it comes with weakness, numbness, trouble speaking or a severe headache, call 911.",
+        urgent="Sudden vision loss or changes in vision need to be checked the same day. If they come with weakness, numbness, trouble speaking or a severe headache, call 911.",
     ),
     "unequal-pupils": dict(
         title="Unequal or Abnormal Pupils",
