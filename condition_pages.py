@@ -259,14 +259,14 @@ CONDITION_PAGES = {
         description="Visual snow syndrome explained: constant TV-static vision, afterimages, light sensitivity and night vision problems, testing and management. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
         summary="Visual snow is the constant visualization of tiny flickering dots, like the static on an old television, across your whole field of vision, with your eyes open or closed. It is thought to come from how the brain processes vision, not from damage to the eyes. It is not dangerous and does not cause blindness, but can be bothersome.",
         sections=[
-            ("Common symptoms", """<p>Visual snow syndrome is diagnosed when the static is present all the time for more than three months, together with at least two of these:</p>
+            ("Common symptoms", """<p>Visual snow syndrome is diagnosed when the static is present all or most of the time for many months, though some people have had it for as long as they can remember. There can also be:</p>
 <ul>
   <li><strong>Afterimages or trails</strong> that linger after looking at or away from an object</li>
-  <li><strong>More noticeable floaters,</strong> flashes or tiny moving dots against a bright sky</li>
+  <li><strong>More noticeable floaters,</strong> flashes or tiny moving dots against a bright background light or certain surfaces</li>
   <li><strong>Sensitivity to light</strong></li>
   <li><strong>Trouble seeing at night</strong></li>
 </ul>
-<p>Many people with visual snow also have migraine or ringing in the ears (tinnitus). Some have had it for as long as they can remember.</p>"""),
+<p>Many people with visual snow also have migraine or ringing in the ears (tinnitus).</p>"""),
             ("How it is diagnosed", """<p>The diagnosis is based on your description of the symptoms and a careful exam. Dr. Verma checks the eyes, the optic nerves and the visual pathways to rule out other conditions that can cause similar symptoms, such as migraine aura, retinal disease or medicine side effects. Visual field testing, OCT imaging or brain imaging may be used when needed.</p>"""),
             ("Managing visual snow", """<ul>
   <li><strong>Understanding the condition,</strong> which many people find reassuring</li>
