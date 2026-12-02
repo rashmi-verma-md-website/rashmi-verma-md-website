@@ -352,7 +352,7 @@ CONDITION_PAGES = {
     "migraine-visual-symptoms": dict(
         title="Migraine with Visual Symptoms",
         description="Migraine with visual aura explained: zigzag lines, blind spots and other visual symptoms, aura without headache, when to worry, and treatment. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Many people with migraine have visual symptoms, called aura, before or during a headache, and some have aura with no headache at all. Aura is usually harmless, but similar symptoms can come from other conditions, so new or unusual visual symptoms deserve a careful evaluation.",
+        summary="Many people with migraine have visual symptoms, called aura, before, during, or after a headache, and some might have aura with no headache at all. Aura is disturbing but usually harmless; however, certain neurological conditions can present with similar symptoms and need a careful evaluation.",
         sections=[
             ("Common visual symptoms", """<ul>
   <li>Shimmering or flickering zigzag lines, often in a crescent shape</li>
