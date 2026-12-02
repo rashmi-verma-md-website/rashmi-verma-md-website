@@ -315,12 +315,12 @@ CONDITION_PAGES = {
   <li><strong>Problems in the visual pathways of the brain,</strong> such as stroke, tumor or inflammation</li>
   <li><strong>Functional vision loss,</strong> a real and common condition in which the visual system is not working properly even though the eyes and brain are structurally healthy. It often improves once it is recognized.</li>
 </ul>"""),
-            ("How it is diagnosed", """<p>Dr. Verma takes a detailed history and does a complete neuro-ophthalmic exam. Testing may include:</p>
+            ("How it is diagnosed", """<p>Dr. Verma takes a detailed history and performs a complete neuro-ophthalmic exam. Testing may include, but is not limited to:</p>
 <ul>
   <li><strong>Visual field testing</strong> and <strong>OCT imaging</strong> of the optic nerve and retina</li>
   <li><strong>Color vision</strong> and other detailed vision tests</li>
-  <li><strong>Electrical tests of the retina and visual pathways (ERG and VEP),</strong> arranged when needed</li>
-  <li><strong>MRI and blood tests</strong> when the findings point to a cause</li>
+  <li><strong>MRI and blood tests</strong> to find a cause for your visual symptoms</li>
+  <li><strong>You might also need electrical tests of the retina and visual pathways (ERG and VEP),</strong> arranged when needed</li>
 </ul>"""),
             ("What to bring", """<p>Records from your previous eye exams, test results and any MRI or CT reports and images help Dr. Verma see how your vision has changed over time and avoid repeating tests.</p>"""),
         ],
