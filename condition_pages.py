@@ -362,7 +362,7 @@ CONDITION_PAGES = {
   <li>Sensitivity to light during a migraine</li>
 </ul>
 <p>Aura without headache becomes more common with age and can be the only sign of migraine.</p>"""),
-            ("Why see a neuro-ophthalmologist?", """<p>Other conditions can cause visual symptoms that look like migraine aura, including a mini-stroke (TIA), retinal problems, seizures, visual snow and raised pressure in the skull. Dr. Verma's exam and testing help confirm whether the symptoms are migraine or something else.</p>"""),
+            ("Why see a neuro-ophthalmologist?", """<p>Other conditions can cause visual symptoms that look like migraine aura, including a mini-stroke (TIA), retinal problems, seizures, visual snow and raised pressure in the skull. Dr. Verma's exam and testing help to confirm or rule out vision- or life-threatening conditions.</p>"""),
             ("How it is diagnosed", """<p>The diagnosis is based mostly on a detailed description of your symptoms and a complete eye and neurological exam. Visual field testing, OCT imaging, or brain or blood vessel imaging may be needed if anything is unusual.</p>"""),
             ("Treatment", """<ul>
   <li><strong>Finding and avoiding triggers,</strong> such as poor sleep, skipped meals, dehydration, stress and certain foods</li>
