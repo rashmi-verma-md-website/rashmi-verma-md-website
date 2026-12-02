@@ -239,8 +239,8 @@ CONDITION_PAGES = {
 </ul>"""),
             ("How it is diagnosed", """<ul>
   <li><strong>Visual field testing</strong> to map exactly what has been lost</li>
-  <li><strong>A complete neuro-ophthalmic exam,</strong> including eye movements and alignment</li>
-  <li><strong>Review of your brain imaging</strong> to match the vision changes to the area of the stroke</li>
+  <li><strong>A complete and dilated neuro-ophthalmic exam,</strong> including eye movements and alignment</li>
+  <li><strong>Review of your brain imaging</strong> to match the vision changes to the area of the stroke, and new imaging including MRI as needed</li>
 </ul>"""),
             ("Recovery and rehabilitation", """<p>Some vision may return in the first few months after a stroke. When loss remains, rehabilitation can help you adapt:</p>
 <ul>
