@@ -269,10 +269,10 @@ CONDITION_PAGES = {
 <p>Many people with visual snow also have migraine or ringing in the ears (tinnitus).</p>"""),
             ("How it is diagnosed", """<p>The diagnosis is based on your description of the symptoms and a careful neuro-ophthalmic exam to rule out other conditions that can cause similar symptoms, such as migraine aura, retinal disease or medication side effects. Visual field testing, OCT imaging and brain imaging help to exclude these, as well as any other condition responsible for your symptoms.</p>"""),
             ("Managing visual snow", """<ul>
-  <li><strong>Understanding the condition,</strong> which many people find reassuring</li>
+  <li><strong>Helping you to understand the condition,</strong> which many people find reassuring</li>
   <li><strong>Tinted glasses,</strong> which help some people with light sensitivity</li>
-  <li><strong>Treating migraine, anxiety and sleep problems,</strong> which can make symptoms worse</li>
-  <li><strong>Medication,</strong> which helps some people. There is no single proven treatment yet, and research is ongoing.</li>
+  <li><strong>Treating associated conditions like migraine, anxiety and sleep problems,</strong> which helps improve symptoms</li>
+  <li><strong>Medication,</strong> which helps some people. There is no single proven treatment yet, however, and research is ongoing.</li>
 </ul>"""),
         ],
         urgent="Visual snow itself is not an emergency. But if you have a sudden new change in your vision, double vision or vision loss, especially with weakness, numbness, trouble speaking or a severe headache, call 911.",
