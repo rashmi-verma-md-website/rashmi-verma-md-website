@@ -280,7 +280,7 @@ CONDITION_PAGES = {
     "blepharospasm-hemifacial-spasm": dict(
         title="Blepharospasm and Hemifacial Spasm",
         description="Blepharospasm and hemifacial spasm explained: involuntary eyelid closing and facial twitching, causes, testing and Botox treatment. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Blepharospasm and hemifacial spasm both cause muscles around the eyes to squeeze or twitch without your control. They are different conditions, but both can usually be treated well with Botox injections in the office.",
+        summary="Blepharospasm and hemifacial spasm both cause the muscles around the eyes to squeeze or twitch without your control. They are both different conditions, but can usually be treated well with Botox injections in the office.",
         sections=[
             ("Blepharospasm", """<p>Benign essential blepharospasm affects <strong>both eyes</strong>. It is a type of dystonia, a movement disorder that starts in the brain.</p>
 <ul>
