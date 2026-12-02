@@ -345,7 +345,7 @@ CONDITION_PAGES = {
   <li><strong>Eye drop tests</strong> that help tell the causes apart</li>
   <li><strong>Imaging of the head, neck or chest</strong> when a more serious cause is suspected</li>
 </ul>"""),
-            ("Treatment", """<p>Treatment depends on the cause. Harmless differences need no treatment. Reading glasses can help with focusing problems from Adie's pupil. When a pupil change points to a problem along a nerve pathway, Dr. Verma coordinates the work-up and treatment with neurology, neurosurgery or other specialists.</p>"""),
+            ("Treatment", """<p>Treatment depends on the cause. Harmless differences need no treatment. Reading glasses can help with focusing problems from Adie's pupil. Imaging studies such as MRI and CT angiography of the head and neck are usually needed to diagnose or exclude more serious problems. Dr. Verma coordinates the work-up and treatment with neurology, neurosurgery or other specialists as needed.</p>"""),
         ],
         urgent="Go to the emergency room right away if unequal pupils appear suddenly with a droopy eyelid, double vision, a severe headache, neck or face pain, or altered consciousness.",
     ),
