@@ -365,10 +365,11 @@ CONDITION_PAGES = {
             ("Why see a neuro-ophthalmologist?", """<p>Other conditions can cause visual symptoms that look like migraine aura, including a mini-stroke (TIA), retinal problems, seizures, visual snow and raised pressure in the skull. Dr. Verma's exam and testing help to confirm or rule out vision- or life-threatening conditions.</p>"""),
             ("How it is diagnosed", """<p>Visual field testing, OCT imaging, plus brain or blood vessel imaging are needed for a detailed evaluation. The diagnosis is also based on a detailed description of your symptoms and a complete eye and neurological exam.</p>"""),
             ("Treatment", """<ul>
-  <li><strong>Finding and avoiding triggers,</strong> such as poor sleep, skipped meals, dehydration, stress and certain foods</li>
-  <li><strong>Medicines</strong> to treat attacks and, for frequent migraine, to prevent them, in coordination with your neurologist or primary care doctor</li>
+  <li><strong>Finding and avoiding triggers,</strong> such as poor sleep, skipped meals, dehydration, stress, and certain foods</li>
+  <li><strong>Medications</strong> to treat attacks and, for frequent migraine, to prevent them, in coordination with your neurologist or primary care doctor</li>
   <li><strong>Talking with your doctor about birth control:</strong> for women who have migraine with aura, estrogen-containing birth control can raise the risk of stroke</li>
-</ul>"""),
+</ul>
+<p>If brain imaging finds another cause for your symptoms, appropriate treatment is started.</p>"""),
         ],
         urgent="Call 911 if visual symptoms are associated with weakness, numbness, trouble speaking or confusion, or with a sudden severe headache. Get checked promptly if you have a first-ever aura after age 50 or an aura that lasts more than an hour.",
     ),
