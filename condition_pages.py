@@ -302,7 +302,7 @@ CONDITION_PAGES = {
   <li><strong>Surgery</strong> is an option for some people: eyelid muscle surgery for blepharospasm, or a procedure to move the blood vessel off the facial nerve for hemifacial spasm.</li>
 </ul>"""),
         ],
-        urgent="Blepharospasm and hemifacial spasm are not emergencies. But sudden weakness or drooping of one side of the face, rather than twitching, can be a sign of stroke. Call 911 right away.",
+        urgent="Blepharospasm and hemifacial spasm are typically not emergencies. But sudden weakness or drooping of one side of the face, rather than twitching, can be a sign of stroke. Call 911 right away.",
     ),
     "unexplained-vision-loss": dict(
         title="Unexplained Vision Loss",
