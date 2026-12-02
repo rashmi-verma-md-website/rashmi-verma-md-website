@@ -226,7 +226,7 @@ CONDITION_PAGES = {
     "vision-after-stroke": dict(
         title="Vision Changes After Stroke",
         description="Vision changes after stroke explained: hemianopia, visual neglect, double vision and cortical visual impairment, testing, rehabilitation and driving. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Much of the brain is involved in vision, so a stroke can affect how you see even when the eyes themselves are healthy. Understanding exactly what has changed is the first step toward getting the most out of the vision you have.",
+        summary="Much of the brain is involved in vision, so a stroke can affect how you see even when the eyes themselves are healthy. Understanding exactly what has changed is the first step towards rehabilitation.",
         sections=[
             ("Common vision problems after stroke", """<ul>
   <li><strong>Hemianopia:</strong> loss of the same half of vision, right or left, in both eyes</li>
