@@ -307,7 +307,7 @@ CONDITION_PAGES = {
     "unexplained-vision-loss": dict(
         title="Unexplained Vision Loss",
         description="Unexplained vision loss: when a routine eye exam cannot find the cause, possible causes in the optic nerve, retina and brain, and how a neuro-ophthalmic evaluation helps. Neuro-ophthalmologist Dr. Rashmi Verma, Long Island.",
-        summary="Sometimes vision is reduced but a routine eye exam, or even visits to other eye specialists, cannot find the reason. A neuro-ophthalmologist looks beyond the eye itself, at the optic nerve, the visual pathways and the brain, to find answers.",
+        summary="Sometimes a routine eye exam, or even visits to other eye specialists, cannot find the reason for reduced, changed or lost vision. A neuro-ophthalmologist looks beyond the eye itself, at the optic nerve, the visual pathways and the brain, to find answers.",
         sections=[
             ("Possible causes", """<ul>
   <li><strong>Optic nerve problems</strong> that can be subtle early on, such as inflammation, compression, inherited conditions, or toxic and nutritional causes</li>
