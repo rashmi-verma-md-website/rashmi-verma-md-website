@@ -310,8 +310,8 @@ CONDITION_PAGES = {
         summary="Sometimes a routine eye exam, or even visits to other eye specialists, cannot find the reason for reduced, changed or lost vision. A neuro-ophthalmologist looks beyond the eye itself, at the optic nerve, the visual pathways and the brain, to find answers.",
         sections=[
             ("Possible causes", """<ul>
-  <li><strong>Optic nerve problems</strong> that can be subtle early on, such as inflammation, compression, inherited conditions, or toxic and nutritional causes</li>
-  <li><strong>Retinal conditions</strong> that are hard to see on a standard exam</li>
+  <li><strong>Optic nerve problems</strong> that can be subtle early on, such as reduced blood flow (ischemia), inflammation, compression, inherited conditions, or toxic and nutritional causes</li>
+  <li><strong>Retinal conditions</strong> that are hard to see on a standard office exam</li>
   <li><strong>Problems in the visual pathways of the brain,</strong> such as stroke, tumor or inflammation</li>
   <li><strong>Functional vision loss,</strong> a real and common condition in which the visual system is not working properly even though the eyes and brain are structurally healthy. It often improves once it is recognized.</li>
 </ul>"""),
