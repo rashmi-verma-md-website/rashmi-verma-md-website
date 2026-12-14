@@ -488,11 +488,11 @@ PAGES["for-physicians.html"] = (
 </div></section>
 <section class="section"><div class="wrap two-col">
   <div>
-    <div class="note"><h3>Referrals welcome for our waitlist</h3><p>The office is opening soon and is not yet seeing patients. You can refer patients now: add them to our waitlist with the <a href="refer/">referral form</a>, and we will contact each patient when scheduling opens. Patients who need urgent care should continue with their current doctors or go to the emergency room.</p></div>
-    <p><a class="btn btn-primary" href="refer/">Refer a patient</a></p>
+    <div class="note"><h3>Referrals welcome for our waitlist</h3><p>The office is opening soon and is not yet seeing patients. You can refer patients now: add them to our waitlist with the <a href="refer/" target="_blank" rel="noopener">referral form</a>, and we will contact each patient when scheduling opens. Patients who need urgent care should continue with their current doctors or go to the emergency room.</p></div>
+    <p><a class="btn btn-primary" href="refer/" target="_blank" rel="noopener">Refer a patient</a></p>
     <h2>How to refer</h2>
     <ol>
-      <li>Complete the short <a href="refer/">referral form</a> (neuroophtho.com/refer) with the patient's name and phone number and your office's contact details.</li>
+      <li>Complete the short <a href="refer/" target="_blank" rel="noopener">referral form</a> (neuroophtho.com/refer) with the patient's name and phone number and your office's contact details.</li>
       <li>Please don't send medical records through the form. We will ask for the reason for referral, recent eye exam notes, visual fields or OCT, and any MRI or CT reports when we schedule{(", by fax at " + e(CONFIG['fax'])) if CONFIG['fax'] else ""}.</li>
       <li>We contact the patient to schedule and confirm insurance.</li>
     </ol>
@@ -538,7 +538,7 @@ PAGES["contact.html"] = (
     <h2>Office information</h2>
     {contact_lines()}
     <h3>Referrals</h3>
-    <p>Physicians can add patients to our waitlist with the <a href="refer/">referral form</a>. See <a href="for-physicians.html">For Physicians</a>.</p>
+    <p>Physicians can add patients to our waitlist with the <a href="refer/" target="_blank" rel="noopener">referral form</a>. See <a href="for-physicians.html">For Physicians</a>.</p>
   </div>
 </div></section>
 """,
@@ -746,7 +746,7 @@ PAGES["es.html"] = (
   <h2>Ayuda gratis con el idioma</h2>
   <p>Ofrecemos intérpretes de español sin costo en cada visita, en persona, por teléfono o por video. Nuestros formularios para pacientes nuevos y nuestro Aviso de prácticas de privacidad están disponibles en español.</p>
   <h2>Cómo hacer una cita</h2>
-  <p>Estamos abriendo pronto. Para entrar en la lista de espera, use nuestro <a href="{e(CONFIG['waitlist_form_url'])}" target="_blank" rel="noopener">formulario en línea</a> o escríbanos a <a href="mailto:{CONFIG['email']}">{CONFIG['email']}</a>. Si su médico le refiere, puede usar el <a href="refer/">formulario de referencia</a>.</p>
+  <p>Estamos abriendo pronto. Para entrar en la lista de espera, use nuestro <a href="{e(CONFIG['waitlist_form_url'])}" target="_blank" rel="noopener">formulario en línea</a> o escríbanos a <a href="mailto:{CONFIG['email']}">{CONFIG['email']}</a>. Si su médico le refiere, puede usar el <a href="refer/" target="_blank" rel="noopener">formulario de referencia</a>.</p>
   <div class="btn-row">{waitlist_cta("Unirse a la lista de espera")}</div>
   <h2>Accesibilidad</h2>
   <p>Los animales de servicio son bienvenidos. No se permiten mascotas ni animales de apoyo emocional. Si necesita formularios en letra grande u otra ayuda, avísenos.</p>
