@@ -39,6 +39,7 @@ NAV = [
     ("services.html", "Services"),
     ("new-patients.html", "New Patients"),
     ("for-physicians.html", "For Physicians"),
+    ("careers.html", "Careers"),
     ("contact.html", "Contact"),
 ]
 
