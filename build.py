@@ -163,7 +163,7 @@ def page(filename, title, description, body, active=None):
     </div>
     <div>
       <p class="footer-head">Careers</p>
-      <p>We're hiring part-time ophthalmic technicians and front desk staff. <a href="careers.html">See open positions</a>.</p>
+      <p>We're hiring an ophthalmic technician and a front desk / medical assistant. <a href="careers.html">See open positions</a>.</p>
       <p class="footer-head">Emergencies</p>
       <p>For a severe headache, sudden vision loss, new double vision, or any other sudden or urgent neurological symptoms, please call 911 or go to the nearest emergency room.</p>
     </div>
@@ -759,7 +759,7 @@ PAGES["es.html"] = (
 
 PAGES["careers.html"] = (
     "Careers",
-    "Join Dr. Rashmi Verma's new neuro-ophthalmology office on Long Island. Hiring part-time ophthalmic technicians and front desk / medical assistants.",
+    "Join Dr. Rashmi Verma's new neuro-ophthalmology office on Long Island. Hiring an ophthalmic technician and a front desk / medical assistant, starting February 2027.",
     f"""
 <section class="page-head"><div class="wrap narrow">
   <p class="eyebrow">Careers</p>
@@ -770,14 +770,15 @@ PAGES["careers.html"] = (
 <section class="section"><div class="wrap">
   <h2>Open positions</h2>
   <div class="cards two">
-    <article class="card"><p class="tag">Part-time</p><h3>Ophthalmic Technician</h3><p>Patient work-ups, visual acuity and pupils, OCT imaging and visual field testing, plus front desk and phones on clinic days. COA or COT certification preferred; we will train the right person on our equipment.</p></article>
-    <article class="card"><p class="tag">Part-time</p><h3>Front Desk / Medical Assistant</h3><p>Greeting and checking in patients, scheduling, insurance verification, and phones, plus helping with testing once trained. Medical office experience preferred.</p></article>
+    <article class="card"><p class="tag">4 to 5 days a week</p><h3>Ophthalmic Technician</h3><p>Patient work-ups, visual acuity and pupils, OCT imaging and visual field testing, plus front desk and phones on clinic days. COA or COT certification preferred; we will train the right person on our equipment.</p><p><strong>Pay:</strong> $22 to $28 per hour, based on experience and certification.</p></article>
+    <article class="card"><p class="tag">4 to 5 days a week</p><h3>Front Desk / Medical Assistant</h3><p>Greeting and checking in patients, scheduling, insurance verification, and phones, plus helping with testing once trained. Medical office experience preferred.</p><p><strong>Pay:</strong> $19 to $24 per hour, based on experience.</p></article>
   </div>
   <div class="two-col">
     <div>
       <h2>What to expect</h2>
       <ul>
-        <li>Part-time schedule on set clinic days</li>
+        <li>4 to 5 days a week, 6 to 8 hours a day, on set clinic days</li>
+        <li>Start date in February 2027</li>
         <li>Occasional evening or weekend clinics</li>
         <li>Paid holidays and paid time off</li>
         <li>Hands-on training in neuro-ophthalmic testing</li>
